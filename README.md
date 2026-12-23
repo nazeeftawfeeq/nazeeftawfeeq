@@ -8,6 +8,5 @@ I build full-stack web systems and applied ML tools, mostly with Python, TypeScr
 
 - **[Mosquito Species Classifier](https://github.com/nazeeftawfeeq/mosquito-species-classifier)** — Benchmarked 11 vision architectures under 109:1 class imbalance and distilled the ensemble into a 0.3 MB ONNX model with 2.05× faster CPU inference than PyTorch FP32.
 
-CSE coursework completed at North South University. Available for full-time engineering roles.
 
 [nazeef.dev](https://nazeef.dev) · [LinkedIn](https://www.linkedin.com/in/nazeeftawfeeq/) · [contact@nazeef.dev](mailto:contact@nazeef.dev)
